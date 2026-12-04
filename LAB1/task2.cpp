@@ -40,7 +40,7 @@ int main()
     const std::string k_String = "WINDOWS";
 
     // Вывод значений констант через пробел
-    std::cout << k_Var << " " << k_String << std::endl;
+    std::cout << k_Var << " " << k_String << "\n";
 
     return 0;
 }
